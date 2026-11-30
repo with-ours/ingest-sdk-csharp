@@ -1010,6 +1010,22 @@ public sealed record class DefaultProperties : JsonModel
     }
 
     /// <summary>
+    /// The Growth Channel tracking ID, captured from the `gc_ref_id` URL parameter.
+    /// Advertisers add `?gc_ref_id={TRACKING_ID}` to their Growth Channel landing
+    /// URLs. Sent as `ref_id` on Growth Channel postbacks. Ex: gc_ref_abc123 Leading
+    /// and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? GcRefID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("gc_ref_id");
+        }
+        init { this._rawData.Set("gc_ref_id", value); }
+    }
+
+    /// <summary>
     /// The Google Click ID. Ex: gclid123 Leading and trailing whitespace is removed
     /// before validation.
     /// </summary>
@@ -1133,6 +1149,52 @@ public sealed record class DefaultProperties : JsonModel
             return this._rawData.GetNullableClass<IsBot>("is_bot");
         }
         init { this._rawData.Set("is_bot", value); }
+    }
+
+    /// <summary>
+    /// The Katalys offer ID. The Web SDK stores the `offer_id` landing-page parameter
+    /// under this name only when the link also carries `publisher_id`. Ex: 1001
+    /// Leading and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? KatalysOfferID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("katalys_offer_id");
+        }
+        init { this._rawData.Set("katalys_offer_id", value); }
+    }
+
+    /// <summary>
+    /// The Katalys publisher (affiliate) ID, captured from the `publisher_id` landing-page
+    /// parameter on Katalys links. Sent to Katalys as `aff_id`. Ex: 2002 Leading
+    /// and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? KatalysPublisherID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("katalys_publisher_id");
+        }
+        init { this._rawData.Set("katalys_publisher_id", value); }
+    }
+
+    /// <summary>
+    /// The Katalys click (transaction) ID. The Web SDK stores the `transaction_id`
+    /// landing-page parameter under this name only when the link also carries `publisher_id`,
+    /// so another network's `transaction_id` is not captured. Ex: ka_tx_abc123 Leading
+    /// and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? KatalysTransactionID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("katalys_transaction_id");
+        }
+        init { this._rawData.Set("katalys_transaction_id", value); }
     }
 
     /// <summary>
@@ -1359,6 +1421,21 @@ public sealed record class DefaultProperties : JsonModel
             return this._rawData.GetNullableClass<string>("referring_domain");
         }
         init { this._rawData.Set("referring_domain", value); }
+    }
+
+    /// <summary>
+    /// The Renshu click ID. The Web SDK stores the `uid` landing-page parameter
+    /// under this name. Sent as `uid` on Renshu postbacks. Ex: rs_click_abc123 Leading
+    /// and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? RenshuUid
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("renshu_uid");
+        }
+        init { this._rawData.Set("renshu_uid", value); }
     }
 
     /// <summary>
@@ -1769,6 +1846,7 @@ public sealed record class DefaultProperties : JsonModel
         _ = this.GadCampaignid;
         _ = this.GadSource;
         _ = this.Gbraid;
+        _ = this.GcRefID;
         _ = this.Gclid;
         _ = this.Graid;
         _ = this.Grclid;
@@ -1778,6 +1856,9 @@ public sealed record class DefaultProperties : JsonModel
         _ = this.IP;
         _ = this.Irclickid;
         this.IsBot?.Validate();
+        _ = this.KatalysOfferID;
+        _ = this.KatalysPublisherID;
+        _ = this.KatalysTransactionID;
         _ = this.LiFatID;
         _ = this.Msclkid;
         _ = this.Ndclid;
@@ -1794,6 +1875,7 @@ public sealed record class DefaultProperties : JsonModel
         _ = this.ReceivedAt;
         _ = this.Referrer;
         _ = this.ReferringDomain;
+        _ = this.RenshuUid;
         _ = this.Sacid;
         _ = this.Sccid;
         _ = this.ScreenHeight;
@@ -7079,6 +7161,19 @@ public sealed record class UserProperties : JsonModel
         init { this._rawData.Set("gbraid", value); }
     }
 
+    /// <summary>
+    /// Leading and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? GcRefID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("gc_ref_id");
+        }
+        init { this._rawData.Set("gc_ref_id", value); }
+    }
+
     public string? Gclid
     {
         get
@@ -7186,6 +7281,45 @@ public sealed record class UserProperties : JsonModel
             return this._rawData.GetNullableClass<string>("job_title");
         }
         init { this._rawData.Set("job_title", value); }
+    }
+
+    /// <summary>
+    /// Leading and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? KatalysOfferID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("katalys_offer_id");
+        }
+        init { this._rawData.Set("katalys_offer_id", value); }
+    }
+
+    /// <summary>
+    /// Leading and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? KatalysPublisherID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("katalys_publisher_id");
+        }
+        init { this._rawData.Set("katalys_publisher_id", value); }
+    }
+
+    /// <summary>
+    /// Leading and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? KatalysTransactionID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("katalys_transaction_id");
+        }
+        init { this._rawData.Set("katalys_transaction_id", value); }
     }
 
     /// <summary>
@@ -7306,6 +7440,19 @@ public sealed record class UserProperties : JsonModel
             return this._rawData.GetNullableClass<string>("referring_domain");
         }
         init { this._rawData.Set("referring_domain", value); }
+    }
+
+    /// <summary>
+    /// Leading and trailing whitespace is removed before validation.
+    /// </summary>
+    public string? RenshuUid
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("renshu_uid");
+        }
+        init { this._rawData.Set("renshu_uid", value); }
     }
 
     /// <summary>
@@ -7600,6 +7747,7 @@ public sealed record class UserProperties : JsonModel
         _ = this.FirstName;
         _ = this.GadSource;
         _ = this.Gbraid;
+        _ = this.GcRefID;
         _ = this.Gclid;
         _ = this.Gender;
         _ = this.Graid;
@@ -7609,6 +7757,9 @@ public sealed record class UserProperties : JsonModel
         _ = this.Irclickid;
         this.IsBot?.Validate();
         _ = this.JobTitle;
+        _ = this.KatalysOfferID;
+        _ = this.KatalysPublisherID;
+        _ = this.KatalysTransactionID;
         _ = this.LastName;
         _ = this.LiFatID;
         _ = this.Msclkid;
@@ -7620,6 +7771,7 @@ public sealed record class UserProperties : JsonModel
         _ = this.RdtCid;
         _ = this.Referrer;
         _ = this.ReferringDomain;
+        _ = this.RenshuUid;
         _ = this.Sacid;
         _ = this.Sccid;
         _ = this.Sid;
