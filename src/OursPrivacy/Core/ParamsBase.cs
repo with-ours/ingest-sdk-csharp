@@ -105,16 +105,14 @@ public abstract record class ParamsBase
                     key,
                     string.Join(
                         ",",
-                        Enumerable.Select(
-                            element.EnumerateArray(),
-                            x =>
-                                x.ValueKind switch
-                                {
-                                    JsonValueKind.Null => "",
-                                    JsonValueKind.True => "true",
-                                    JsonValueKind.False => "false",
-                                    _ => x.GetString(),
-                                }
+                        Enumerable.Select(element.EnumerateArray(), x =>
+                            x.ValueKind switch
+                            {
+                                JsonValueKind.Null => "",
+                                JsonValueKind.True => "true",
+                                JsonValueKind.False => "false",
+                                _ => x.GetString(),
+                            }
                         )
                     )
                 );
