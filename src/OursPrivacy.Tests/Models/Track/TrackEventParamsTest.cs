@@ -58,6 +58,7 @@ public class TrackEventParamsTest : TestBase
                 GadCampaignid = "gad_campaignid",
                 GadSource = "gad_source",
                 Gbraid = "gbraid",
+                GcRefID = "gc_ref_id",
                 Gclid = "gclid",
                 Graid = "graid",
                 Grclid = "grclid",
@@ -67,6 +68,9 @@ public class TrackEventParamsTest : TestBase
                 IP = "ip",
                 Irclickid = "irclickid",
                 IsBot = "string",
+                KatalysOfferID = "katalys_offer_id",
+                KatalysPublisherID = "katalys_publisher_id",
+                KatalysTransactionID = "katalys_transaction_id",
                 LiFatID = "li_fat_id",
                 Msclkid = "msclkid",
                 Ndclid = "ndclid",
@@ -83,6 +87,7 @@ public class TrackEventParamsTest : TestBase
                 ReceivedAt = "received_at",
                 Referrer = "referrer",
                 ReferringDomain = "referring_domain",
+                RenshuUid = "renshu_uid",
                 Sacid = "sacid",
                 Sccid = "sccid",
                 ScreenHeight = 0,
@@ -152,6 +157,7 @@ public class TrackEventParamsTest : TestBase
                 FirstName = "first_name",
                 GadSource = "gad_source",
                 Gbraid = "gbraid",
+                GcRefID = "gc_ref_id",
                 Gclid = "gclid",
                 Gender = "gender",
                 Graid = "graid",
@@ -161,6 +167,9 @@ public class TrackEventParamsTest : TestBase
                 Irclickid = "irclickid",
                 IsBot = "string",
                 JobTitle = "job_title",
+                KatalysOfferID = "katalys_offer_id",
+                KatalysPublisherID = "katalys_publisher_id",
+                KatalysTransactionID = "katalys_transaction_id",
                 LastName = "last_name",
                 LiFatID = "li_fat_id",
                 Msclkid = "msclkid",
@@ -172,6 +181,7 @@ public class TrackEventParamsTest : TestBase
                 RdtCid = "rdt_cid",
                 Referrer = "referrer",
                 ReferringDomain = "referring_domain",
+                RenshuUid = "renshu_uid",
                 Sacid = "sacid",
                 Sccid = "sccid",
                 Sid = "sid",
@@ -241,6 +251,7 @@ public class TrackEventParamsTest : TestBase
             GadCampaignid = "gad_campaignid",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Graid = "graid",
             Grclid = "grclid",
@@ -250,6 +261,9 @@ public class TrackEventParamsTest : TestBase
             IP = "ip",
             Irclickid = "irclickid",
             IsBot = "string",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
             Ndclid = "ndclid",
@@ -266,6 +280,7 @@ public class TrackEventParamsTest : TestBase
             ReceivedAt = "received_at",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             ScreenHeight = 0,
@@ -332,6 +347,7 @@ public class TrackEventParamsTest : TestBase
             FirstName = "first_name",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Gender = "gender",
             Graid = "graid",
@@ -341,6 +357,9 @@ public class TrackEventParamsTest : TestBase
             Irclickid = "irclickid",
             IsBot = "string",
             JobTitle = "job_title",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LastName = "last_name",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
@@ -352,6 +371,7 @@ public class TrackEventParamsTest : TestBase
             RdtCid = "rdt_cid",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             Sid = "sid",
@@ -525,6 +545,7 @@ public class TrackEventParamsTest : TestBase
                 GadCampaignid = "gad_campaignid",
                 GadSource = "gad_source",
                 Gbraid = "gbraid",
+                GcRefID = "gc_ref_id",
                 Gclid = "gclid",
                 Graid = "graid",
                 Grclid = "grclid",
@@ -534,6 +555,9 @@ public class TrackEventParamsTest : TestBase
                 IP = "ip",
                 Irclickid = "irclickid",
                 IsBot = "string",
+                KatalysOfferID = "katalys_offer_id",
+                KatalysPublisherID = "katalys_publisher_id",
+                KatalysTransactionID = "katalys_transaction_id",
                 LiFatID = "li_fat_id",
                 Msclkid = "msclkid",
                 Ndclid = "ndclid",
@@ -550,6 +574,7 @@ public class TrackEventParamsTest : TestBase
                 ReceivedAt = "received_at",
                 Referrer = "referrer",
                 ReferringDomain = "referring_domain",
+                RenshuUid = "renshu_uid",
                 Sacid = "sacid",
                 Sccid = "sccid",
                 ScreenHeight = 0,
@@ -619,6 +644,7 @@ public class TrackEventParamsTest : TestBase
                 FirstName = "first_name",
                 GadSource = "gad_source",
                 Gbraid = "gbraid",
+                GcRefID = "gc_ref_id",
                 Gclid = "gclid",
                 Gender = "gender",
                 Graid = "graid",
@@ -628,6 +654,9 @@ public class TrackEventParamsTest : TestBase
                 Irclickid = "irclickid",
                 IsBot = "string",
                 JobTitle = "job_title",
+                KatalysOfferID = "katalys_offer_id",
+                KatalysPublisherID = "katalys_publisher_id",
+                KatalysTransactionID = "katalys_transaction_id",
                 LastName = "last_name",
                 LiFatID = "li_fat_id",
                 Msclkid = "msclkid",
@@ -639,6 +668,7 @@ public class TrackEventParamsTest : TestBase
                 RdtCid = "rdt_cid",
                 Referrer = "referrer",
                 ReferringDomain = "referring_domain",
+                RenshuUid = "renshu_uid",
                 Sacid = "sacid",
                 Sccid = "sccid",
                 Sid = "sid",
@@ -717,6 +747,7 @@ public class DefaultPropertiesTest : TestBase
             GadCampaignid = "gad_campaignid",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Graid = "graid",
             Grclid = "grclid",
@@ -726,6 +757,9 @@ public class DefaultPropertiesTest : TestBase
             IP = "ip",
             Irclickid = "irclickid",
             IsBot = "string",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
             Ndclid = "ndclid",
@@ -742,6 +776,7 @@ public class DefaultPropertiesTest : TestBase
             ReceivedAt = "received_at",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             ScreenHeight = 0,
@@ -811,6 +846,7 @@ public class DefaultPropertiesTest : TestBase
         string expectedGadCampaignid = "gad_campaignid";
         string expectedGadSource = "gad_source";
         string expectedGbraid = "gbraid";
+        string expectedGcRefID = "gc_ref_id";
         string expectedGclid = "gclid";
         string expectedGraid = "graid";
         string expectedGrclid = "grclid";
@@ -820,6 +856,9 @@ public class DefaultPropertiesTest : TestBase
         string expectedIP = "ip";
         string expectedIrclickid = "irclickid";
         IsBot expectedIsBot = "string";
+        string expectedKatalysOfferID = "katalys_offer_id";
+        string expectedKatalysPublisherID = "katalys_publisher_id";
+        string expectedKatalysTransactionID = "katalys_transaction_id";
         string expectedLiFatID = "li_fat_id";
         string expectedMsclkid = "msclkid";
         string expectedNdclid = "ndclid";
@@ -836,6 +875,7 @@ public class DefaultPropertiesTest : TestBase
         string expectedReceivedAt = "received_at";
         string expectedReferrer = "referrer";
         string expectedReferringDomain = "referring_domain";
+        string expectedRenshuUid = "renshu_uid";
         string expectedSacid = "sacid";
         string expectedSccid = "sccid";
         double expectedScreenHeight = 0;
@@ -904,6 +944,7 @@ public class DefaultPropertiesTest : TestBase
         Assert.Equal(expectedGadCampaignid, model.GadCampaignid);
         Assert.Equal(expectedGadSource, model.GadSource);
         Assert.Equal(expectedGbraid, model.Gbraid);
+        Assert.Equal(expectedGcRefID, model.GcRefID);
         Assert.Equal(expectedGclid, model.Gclid);
         Assert.Equal(expectedGraid, model.Graid);
         Assert.Equal(expectedGrclid, model.Grclid);
@@ -913,6 +954,9 @@ public class DefaultPropertiesTest : TestBase
         Assert.Equal(expectedIP, model.IP);
         Assert.Equal(expectedIrclickid, model.Irclickid);
         Assert.Equal(expectedIsBot, model.IsBot);
+        Assert.Equal(expectedKatalysOfferID, model.KatalysOfferID);
+        Assert.Equal(expectedKatalysPublisherID, model.KatalysPublisherID);
+        Assert.Equal(expectedKatalysTransactionID, model.KatalysTransactionID);
         Assert.Equal(expectedLiFatID, model.LiFatID);
         Assert.Equal(expectedMsclkid, model.Msclkid);
         Assert.Equal(expectedNdclid, model.Ndclid);
@@ -929,6 +973,7 @@ public class DefaultPropertiesTest : TestBase
         Assert.Equal(expectedReceivedAt, model.ReceivedAt);
         Assert.Equal(expectedReferrer, model.Referrer);
         Assert.Equal(expectedReferringDomain, model.ReferringDomain);
+        Assert.Equal(expectedRenshuUid, model.RenshuUid);
         Assert.Equal(expectedSacid, model.Sacid);
         Assert.Equal(expectedSccid, model.Sccid);
         Assert.Equal(expectedScreenHeight, model.ScreenHeight);
@@ -1003,6 +1048,7 @@ public class DefaultPropertiesTest : TestBase
             GadCampaignid = "gad_campaignid",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Graid = "graid",
             Grclid = "grclid",
@@ -1012,6 +1058,9 @@ public class DefaultPropertiesTest : TestBase
             IP = "ip",
             Irclickid = "irclickid",
             IsBot = "string",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
             Ndclid = "ndclid",
@@ -1028,6 +1077,7 @@ public class DefaultPropertiesTest : TestBase
             ReceivedAt = "received_at",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             ScreenHeight = 0,
@@ -1111,6 +1161,7 @@ public class DefaultPropertiesTest : TestBase
             GadCampaignid = "gad_campaignid",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Graid = "graid",
             Grclid = "grclid",
@@ -1120,6 +1171,9 @@ public class DefaultPropertiesTest : TestBase
             IP = "ip",
             Irclickid = "irclickid",
             IsBot = "string",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
             Ndclid = "ndclid",
@@ -1136,6 +1190,7 @@ public class DefaultPropertiesTest : TestBase
             ReceivedAt = "received_at",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             ScreenHeight = 0,
@@ -1212,6 +1267,7 @@ public class DefaultPropertiesTest : TestBase
         string expectedGadCampaignid = "gad_campaignid";
         string expectedGadSource = "gad_source";
         string expectedGbraid = "gbraid";
+        string expectedGcRefID = "gc_ref_id";
         string expectedGclid = "gclid";
         string expectedGraid = "graid";
         string expectedGrclid = "grclid";
@@ -1221,6 +1277,9 @@ public class DefaultPropertiesTest : TestBase
         string expectedIP = "ip";
         string expectedIrclickid = "irclickid";
         IsBot expectedIsBot = "string";
+        string expectedKatalysOfferID = "katalys_offer_id";
+        string expectedKatalysPublisherID = "katalys_publisher_id";
+        string expectedKatalysTransactionID = "katalys_transaction_id";
         string expectedLiFatID = "li_fat_id";
         string expectedMsclkid = "msclkid";
         string expectedNdclid = "ndclid";
@@ -1237,6 +1296,7 @@ public class DefaultPropertiesTest : TestBase
         string expectedReceivedAt = "received_at";
         string expectedReferrer = "referrer";
         string expectedReferringDomain = "referring_domain";
+        string expectedRenshuUid = "renshu_uid";
         string expectedSacid = "sacid";
         string expectedSccid = "sccid";
         double expectedScreenHeight = 0;
@@ -1305,6 +1365,7 @@ public class DefaultPropertiesTest : TestBase
         Assert.Equal(expectedGadCampaignid, deserialized.GadCampaignid);
         Assert.Equal(expectedGadSource, deserialized.GadSource);
         Assert.Equal(expectedGbraid, deserialized.Gbraid);
+        Assert.Equal(expectedGcRefID, deserialized.GcRefID);
         Assert.Equal(expectedGclid, deserialized.Gclid);
         Assert.Equal(expectedGraid, deserialized.Graid);
         Assert.Equal(expectedGrclid, deserialized.Grclid);
@@ -1314,6 +1375,9 @@ public class DefaultPropertiesTest : TestBase
         Assert.Equal(expectedIP, deserialized.IP);
         Assert.Equal(expectedIrclickid, deserialized.Irclickid);
         Assert.Equal(expectedIsBot, deserialized.IsBot);
+        Assert.Equal(expectedKatalysOfferID, deserialized.KatalysOfferID);
+        Assert.Equal(expectedKatalysPublisherID, deserialized.KatalysPublisherID);
+        Assert.Equal(expectedKatalysTransactionID, deserialized.KatalysTransactionID);
         Assert.Equal(expectedLiFatID, deserialized.LiFatID);
         Assert.Equal(expectedMsclkid, deserialized.Msclkid);
         Assert.Equal(expectedNdclid, deserialized.Ndclid);
@@ -1330,6 +1394,7 @@ public class DefaultPropertiesTest : TestBase
         Assert.Equal(expectedReceivedAt, deserialized.ReceivedAt);
         Assert.Equal(expectedReferrer, deserialized.Referrer);
         Assert.Equal(expectedReferringDomain, deserialized.ReferringDomain);
+        Assert.Equal(expectedRenshuUid, deserialized.RenshuUid);
         Assert.Equal(expectedSacid, deserialized.Sacid);
         Assert.Equal(expectedSccid, deserialized.Sccid);
         Assert.Equal(expectedScreenHeight, deserialized.ScreenHeight);
@@ -1404,6 +1469,7 @@ public class DefaultPropertiesTest : TestBase
             GadCampaignid = "gad_campaignid",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Graid = "graid",
             Grclid = "grclid",
@@ -1413,6 +1479,9 @@ public class DefaultPropertiesTest : TestBase
             IP = "ip",
             Irclickid = "irclickid",
             IsBot = "string",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
             Ndclid = "ndclid",
@@ -1429,6 +1498,7 @@ public class DefaultPropertiesTest : TestBase
             ReceivedAt = "received_at",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             ScreenHeight = 0,
@@ -1547,6 +1617,8 @@ public class DefaultPropertiesTest : TestBase
         Assert.False(model.RawData.ContainsKey("gad_source"));
         Assert.Null(model.Gbraid);
         Assert.False(model.RawData.ContainsKey("gbraid"));
+        Assert.Null(model.GcRefID);
+        Assert.False(model.RawData.ContainsKey("gc_ref_id"));
         Assert.Null(model.Gclid);
         Assert.False(model.RawData.ContainsKey("gclid"));
         Assert.Null(model.Graid);
@@ -1565,6 +1637,12 @@ public class DefaultPropertiesTest : TestBase
         Assert.False(model.RawData.ContainsKey("irclickid"));
         Assert.Null(model.IsBot);
         Assert.False(model.RawData.ContainsKey("is_bot"));
+        Assert.Null(model.KatalysOfferID);
+        Assert.False(model.RawData.ContainsKey("katalys_offer_id"));
+        Assert.Null(model.KatalysPublisherID);
+        Assert.False(model.RawData.ContainsKey("katalys_publisher_id"));
+        Assert.Null(model.KatalysTransactionID);
+        Assert.False(model.RawData.ContainsKey("katalys_transaction_id"));
         Assert.Null(model.LiFatID);
         Assert.False(model.RawData.ContainsKey("li_fat_id"));
         Assert.Null(model.Msclkid);
@@ -1597,6 +1675,8 @@ public class DefaultPropertiesTest : TestBase
         Assert.False(model.RawData.ContainsKey("referrer"));
         Assert.Null(model.ReferringDomain);
         Assert.False(model.RawData.ContainsKey("referring_domain"));
+        Assert.Null(model.RenshuUid);
+        Assert.False(model.RawData.ContainsKey("renshu_uid"));
         Assert.Null(model.Sacid);
         Assert.False(model.RawData.ContainsKey("sacid"));
         Assert.Null(model.Sccid);
@@ -1705,6 +1785,7 @@ public class DefaultPropertiesTest : TestBase
             GadCampaignid = null,
             GadSource = null,
             Gbraid = null,
+            GcRefID = null,
             Gclid = null,
             Graid = null,
             Grclid = null,
@@ -1714,6 +1795,9 @@ public class DefaultPropertiesTest : TestBase
             IP = null,
             Irclickid = null,
             IsBot = null,
+            KatalysOfferID = null,
+            KatalysPublisherID = null,
+            KatalysTransactionID = null,
             LiFatID = null,
             Msclkid = null,
             Ndclid = null,
@@ -1730,6 +1814,7 @@ public class DefaultPropertiesTest : TestBase
             ReceivedAt = null,
             Referrer = null,
             ReferringDomain = null,
+            RenshuUid = null,
             Sacid = null,
             Sccid = null,
             ScreenHeight = null,
@@ -1840,6 +1925,8 @@ public class DefaultPropertiesTest : TestBase
         Assert.True(model.RawData.ContainsKey("gad_source"));
         Assert.Null(model.Gbraid);
         Assert.True(model.RawData.ContainsKey("gbraid"));
+        Assert.Null(model.GcRefID);
+        Assert.True(model.RawData.ContainsKey("gc_ref_id"));
         Assert.Null(model.Gclid);
         Assert.True(model.RawData.ContainsKey("gclid"));
         Assert.Null(model.Graid);
@@ -1858,6 +1945,12 @@ public class DefaultPropertiesTest : TestBase
         Assert.True(model.RawData.ContainsKey("irclickid"));
         Assert.Null(model.IsBot);
         Assert.True(model.RawData.ContainsKey("is_bot"));
+        Assert.Null(model.KatalysOfferID);
+        Assert.True(model.RawData.ContainsKey("katalys_offer_id"));
+        Assert.Null(model.KatalysPublisherID);
+        Assert.True(model.RawData.ContainsKey("katalys_publisher_id"));
+        Assert.Null(model.KatalysTransactionID);
+        Assert.True(model.RawData.ContainsKey("katalys_transaction_id"));
         Assert.Null(model.LiFatID);
         Assert.True(model.RawData.ContainsKey("li_fat_id"));
         Assert.Null(model.Msclkid);
@@ -1890,6 +1983,8 @@ public class DefaultPropertiesTest : TestBase
         Assert.True(model.RawData.ContainsKey("referrer"));
         Assert.Null(model.ReferringDomain);
         Assert.True(model.RawData.ContainsKey("referring_domain"));
+        Assert.Null(model.RenshuUid);
+        Assert.True(model.RawData.ContainsKey("renshu_uid"));
         Assert.Null(model.Sacid);
         Assert.True(model.RawData.ContainsKey("sacid"));
         Assert.Null(model.Sccid);
@@ -1990,6 +2085,7 @@ public class DefaultPropertiesTest : TestBase
             GadCampaignid = null,
             GadSource = null,
             Gbraid = null,
+            GcRefID = null,
             Gclid = null,
             Graid = null,
             Grclid = null,
@@ -1999,6 +2095,9 @@ public class DefaultPropertiesTest : TestBase
             IP = null,
             Irclickid = null,
             IsBot = null,
+            KatalysOfferID = null,
+            KatalysPublisherID = null,
+            KatalysTransactionID = null,
             LiFatID = null,
             Msclkid = null,
             Ndclid = null,
@@ -2015,6 +2114,7 @@ public class DefaultPropertiesTest : TestBase
             ReceivedAt = null,
             Referrer = null,
             ReferringDomain = null,
+            RenshuUid = null,
             Sacid = null,
             Sccid = null,
             ScreenHeight = null,
@@ -2092,6 +2192,7 @@ public class DefaultPropertiesTest : TestBase
             GadCampaignid = "gad_campaignid",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Graid = "graid",
             Grclid = "grclid",
@@ -2101,6 +2202,9 @@ public class DefaultPropertiesTest : TestBase
             IP = "ip",
             Irclickid = "irclickid",
             IsBot = "string",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
             Ndclid = "ndclid",
@@ -2117,6 +2221,7 @@ public class DefaultPropertiesTest : TestBase
             ReceivedAt = "received_at",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             ScreenHeight = 0,
@@ -3438,6 +3543,7 @@ public class UserPropertiesTest : TestBase
             FirstName = "first_name",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Gender = "gender",
             Graid = "graid",
@@ -3447,6 +3553,9 @@ public class UserPropertiesTest : TestBase
             Irclickid = "irclickid",
             IsBot = "string",
             JobTitle = "job_title",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LastName = "last_name",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
@@ -3458,6 +3567,7 @@ public class UserPropertiesTest : TestBase
             RdtCid = "rdt_cid",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             Sid = "sid",
@@ -3513,6 +3623,7 @@ public class UserPropertiesTest : TestBase
         string expectedFirstName = "first_name";
         string expectedGadSource = "gad_source";
         string expectedGbraid = "gbraid";
+        string expectedGcRefID = "gc_ref_id";
         string expectedGclid = "gclid";
         string expectedGender = "gender";
         string expectedGraid = "graid";
@@ -3522,6 +3633,9 @@ public class UserPropertiesTest : TestBase
         string expectedIrclickid = "irclickid";
         UserPropertiesIsBot expectedIsBot = "string";
         string expectedJobTitle = "job_title";
+        string expectedKatalysOfferID = "katalys_offer_id";
+        string expectedKatalysPublisherID = "katalys_publisher_id";
+        string expectedKatalysTransactionID = "katalys_transaction_id";
         string expectedLastName = "last_name";
         string expectedLiFatID = "li_fat_id";
         string expectedMsclkid = "msclkid";
@@ -3533,6 +3647,7 @@ public class UserPropertiesTest : TestBase
         string expectedRdtCid = "rdt_cid";
         string expectedReferrer = "referrer";
         string expectedReferringDomain = "referring_domain";
+        string expectedRenshuUid = "renshu_uid";
         string expectedSacid = "sacid";
         string expectedSccid = "sccid";
         string expectedSid = "sid";
@@ -3598,6 +3713,7 @@ public class UserPropertiesTest : TestBase
         Assert.Equal(expectedFirstName, model.FirstName);
         Assert.Equal(expectedGadSource, model.GadSource);
         Assert.Equal(expectedGbraid, model.Gbraid);
+        Assert.Equal(expectedGcRefID, model.GcRefID);
         Assert.Equal(expectedGclid, model.Gclid);
         Assert.Equal(expectedGender, model.Gender);
         Assert.Equal(expectedGraid, model.Graid);
@@ -3607,6 +3723,9 @@ public class UserPropertiesTest : TestBase
         Assert.Equal(expectedIrclickid, model.Irclickid);
         Assert.Equal(expectedIsBot, model.IsBot);
         Assert.Equal(expectedJobTitle, model.JobTitle);
+        Assert.Equal(expectedKatalysOfferID, model.KatalysOfferID);
+        Assert.Equal(expectedKatalysPublisherID, model.KatalysPublisherID);
+        Assert.Equal(expectedKatalysTransactionID, model.KatalysTransactionID);
         Assert.Equal(expectedLastName, model.LastName);
         Assert.Equal(expectedLiFatID, model.LiFatID);
         Assert.Equal(expectedMsclkid, model.Msclkid);
@@ -3618,6 +3737,7 @@ public class UserPropertiesTest : TestBase
         Assert.Equal(expectedRdtCid, model.RdtCid);
         Assert.Equal(expectedReferrer, model.Referrer);
         Assert.Equal(expectedReferringDomain, model.ReferringDomain);
+        Assert.Equal(expectedRenshuUid, model.RenshuUid);
         Assert.Equal(expectedSacid, model.Sacid);
         Assert.Equal(expectedSccid, model.Sccid);
         Assert.Equal(expectedSid, model.Sid);
@@ -3675,6 +3795,7 @@ public class UserPropertiesTest : TestBase
             FirstName = "first_name",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Gender = "gender",
             Graid = "graid",
@@ -3684,6 +3805,9 @@ public class UserPropertiesTest : TestBase
             Irclickid = "irclickid",
             IsBot = "string",
             JobTitle = "job_title",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LastName = "last_name",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
@@ -3695,6 +3819,7 @@ public class UserPropertiesTest : TestBase
             RdtCid = "rdt_cid",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             Sid = "sid",
@@ -3761,6 +3886,7 @@ public class UserPropertiesTest : TestBase
             FirstName = "first_name",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Gender = "gender",
             Graid = "graid",
@@ -3770,6 +3896,9 @@ public class UserPropertiesTest : TestBase
             Irclickid = "irclickid",
             IsBot = "string",
             JobTitle = "job_title",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LastName = "last_name",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
@@ -3781,6 +3910,7 @@ public class UserPropertiesTest : TestBase
             RdtCid = "rdt_cid",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             Sid = "sid",
@@ -3843,6 +3973,7 @@ public class UserPropertiesTest : TestBase
         string expectedFirstName = "first_name";
         string expectedGadSource = "gad_source";
         string expectedGbraid = "gbraid";
+        string expectedGcRefID = "gc_ref_id";
         string expectedGclid = "gclid";
         string expectedGender = "gender";
         string expectedGraid = "graid";
@@ -3852,6 +3983,9 @@ public class UserPropertiesTest : TestBase
         string expectedIrclickid = "irclickid";
         UserPropertiesIsBot expectedIsBot = "string";
         string expectedJobTitle = "job_title";
+        string expectedKatalysOfferID = "katalys_offer_id";
+        string expectedKatalysPublisherID = "katalys_publisher_id";
+        string expectedKatalysTransactionID = "katalys_transaction_id";
         string expectedLastName = "last_name";
         string expectedLiFatID = "li_fat_id";
         string expectedMsclkid = "msclkid";
@@ -3863,6 +3997,7 @@ public class UserPropertiesTest : TestBase
         string expectedRdtCid = "rdt_cid";
         string expectedReferrer = "referrer";
         string expectedReferringDomain = "referring_domain";
+        string expectedRenshuUid = "renshu_uid";
         string expectedSacid = "sacid";
         string expectedSccid = "sccid";
         string expectedSid = "sid";
@@ -3928,6 +4063,7 @@ public class UserPropertiesTest : TestBase
         Assert.Equal(expectedFirstName, deserialized.FirstName);
         Assert.Equal(expectedGadSource, deserialized.GadSource);
         Assert.Equal(expectedGbraid, deserialized.Gbraid);
+        Assert.Equal(expectedGcRefID, deserialized.GcRefID);
         Assert.Equal(expectedGclid, deserialized.Gclid);
         Assert.Equal(expectedGender, deserialized.Gender);
         Assert.Equal(expectedGraid, deserialized.Graid);
@@ -3937,6 +4073,9 @@ public class UserPropertiesTest : TestBase
         Assert.Equal(expectedIrclickid, deserialized.Irclickid);
         Assert.Equal(expectedIsBot, deserialized.IsBot);
         Assert.Equal(expectedJobTitle, deserialized.JobTitle);
+        Assert.Equal(expectedKatalysOfferID, deserialized.KatalysOfferID);
+        Assert.Equal(expectedKatalysPublisherID, deserialized.KatalysPublisherID);
+        Assert.Equal(expectedKatalysTransactionID, deserialized.KatalysTransactionID);
         Assert.Equal(expectedLastName, deserialized.LastName);
         Assert.Equal(expectedLiFatID, deserialized.LiFatID);
         Assert.Equal(expectedMsclkid, deserialized.Msclkid);
@@ -3948,6 +4087,7 @@ public class UserPropertiesTest : TestBase
         Assert.Equal(expectedRdtCid, deserialized.RdtCid);
         Assert.Equal(expectedReferrer, deserialized.Referrer);
         Assert.Equal(expectedReferringDomain, deserialized.ReferringDomain);
+        Assert.Equal(expectedRenshuUid, deserialized.RenshuUid);
         Assert.Equal(expectedSacid, deserialized.Sacid);
         Assert.Equal(expectedSccid, deserialized.Sccid);
         Assert.Equal(expectedSid, deserialized.Sid);
@@ -4005,6 +4145,7 @@ public class UserPropertiesTest : TestBase
             FirstName = "first_name",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Gender = "gender",
             Graid = "graid",
@@ -4014,6 +4155,9 @@ public class UserPropertiesTest : TestBase
             Irclickid = "irclickid",
             IsBot = "string",
             JobTitle = "job_title",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LastName = "last_name",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
@@ -4025,6 +4169,7 @@ public class UserPropertiesTest : TestBase
             RdtCid = "rdt_cid",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             Sid = "sid",
@@ -4115,6 +4260,8 @@ public class UserPropertiesTest : TestBase
         Assert.False(model.RawData.ContainsKey("gad_source"));
         Assert.Null(model.Gbraid);
         Assert.False(model.RawData.ContainsKey("gbraid"));
+        Assert.Null(model.GcRefID);
+        Assert.False(model.RawData.ContainsKey("gc_ref_id"));
         Assert.Null(model.Gclid);
         Assert.False(model.RawData.ContainsKey("gclid"));
         Assert.Null(model.Gender);
@@ -4133,6 +4280,12 @@ public class UserPropertiesTest : TestBase
         Assert.False(model.RawData.ContainsKey("is_bot"));
         Assert.Null(model.JobTitle);
         Assert.False(model.RawData.ContainsKey("job_title"));
+        Assert.Null(model.KatalysOfferID);
+        Assert.False(model.RawData.ContainsKey("katalys_offer_id"));
+        Assert.Null(model.KatalysPublisherID);
+        Assert.False(model.RawData.ContainsKey("katalys_publisher_id"));
+        Assert.Null(model.KatalysTransactionID);
+        Assert.False(model.RawData.ContainsKey("katalys_transaction_id"));
         Assert.Null(model.LastName);
         Assert.False(model.RawData.ContainsKey("last_name"));
         Assert.Null(model.LiFatID);
@@ -4155,6 +4308,8 @@ public class UserPropertiesTest : TestBase
         Assert.False(model.RawData.ContainsKey("referrer"));
         Assert.Null(model.ReferringDomain);
         Assert.False(model.RawData.ContainsKey("referring_domain"));
+        Assert.Null(model.RenshuUid);
+        Assert.False(model.RawData.ContainsKey("renshu_uid"));
         Assert.Null(model.Sacid);
         Assert.False(model.RawData.ContainsKey("sacid"));
         Assert.Null(model.Sccid);
@@ -4240,6 +4395,7 @@ public class UserPropertiesTest : TestBase
             FirstName = null,
             GadSource = null,
             Gbraid = null,
+            GcRefID = null,
             Gclid = null,
             Gender = null,
             Graid = null,
@@ -4249,6 +4405,9 @@ public class UserPropertiesTest : TestBase
             Irclickid = null,
             IsBot = null,
             JobTitle = null,
+            KatalysOfferID = null,
+            KatalysPublisherID = null,
+            KatalysTransactionID = null,
             LastName = null,
             LiFatID = null,
             Msclkid = null,
@@ -4260,6 +4419,7 @@ public class UserPropertiesTest : TestBase
             RdtCid = null,
             Referrer = null,
             ReferringDomain = null,
+            RenshuUid = null,
             Sacid = null,
             Sccid = null,
             Sid = null,
@@ -4342,6 +4502,8 @@ public class UserPropertiesTest : TestBase
         Assert.True(model.RawData.ContainsKey("gad_source"));
         Assert.Null(model.Gbraid);
         Assert.True(model.RawData.ContainsKey("gbraid"));
+        Assert.Null(model.GcRefID);
+        Assert.True(model.RawData.ContainsKey("gc_ref_id"));
         Assert.Null(model.Gclid);
         Assert.True(model.RawData.ContainsKey("gclid"));
         Assert.Null(model.Gender);
@@ -4360,6 +4522,12 @@ public class UserPropertiesTest : TestBase
         Assert.True(model.RawData.ContainsKey("is_bot"));
         Assert.Null(model.JobTitle);
         Assert.True(model.RawData.ContainsKey("job_title"));
+        Assert.Null(model.KatalysOfferID);
+        Assert.True(model.RawData.ContainsKey("katalys_offer_id"));
+        Assert.Null(model.KatalysPublisherID);
+        Assert.True(model.RawData.ContainsKey("katalys_publisher_id"));
+        Assert.Null(model.KatalysTransactionID);
+        Assert.True(model.RawData.ContainsKey("katalys_transaction_id"));
         Assert.Null(model.LastName);
         Assert.True(model.RawData.ContainsKey("last_name"));
         Assert.Null(model.LiFatID);
@@ -4382,6 +4550,8 @@ public class UserPropertiesTest : TestBase
         Assert.True(model.RawData.ContainsKey("referrer"));
         Assert.Null(model.ReferringDomain);
         Assert.True(model.RawData.ContainsKey("referring_domain"));
+        Assert.Null(model.RenshuUid);
+        Assert.True(model.RawData.ContainsKey("renshu_uid"));
         Assert.Null(model.Sacid);
         Assert.True(model.RawData.ContainsKey("sacid"));
         Assert.Null(model.Sccid);
@@ -4459,6 +4629,7 @@ public class UserPropertiesTest : TestBase
             FirstName = null,
             GadSource = null,
             Gbraid = null,
+            GcRefID = null,
             Gclid = null,
             Gender = null,
             Graid = null,
@@ -4468,6 +4639,9 @@ public class UserPropertiesTest : TestBase
             Irclickid = null,
             IsBot = null,
             JobTitle = null,
+            KatalysOfferID = null,
+            KatalysPublisherID = null,
+            KatalysTransactionID = null,
             LastName = null,
             LiFatID = null,
             Msclkid = null,
@@ -4479,6 +4653,7 @@ public class UserPropertiesTest : TestBase
             RdtCid = null,
             Referrer = null,
             ReferringDomain = null,
+            RenshuUid = null,
             Sacid = null,
             Sccid = null,
             Sid = null,
@@ -4539,6 +4714,7 @@ public class UserPropertiesTest : TestBase
             FirstName = "first_name",
             GadSource = "gad_source",
             Gbraid = "gbraid",
+            GcRefID = "gc_ref_id",
             Gclid = "gclid",
             Gender = "gender",
             Graid = "graid",
@@ -4548,6 +4724,9 @@ public class UserPropertiesTest : TestBase
             Irclickid = "irclickid",
             IsBot = "string",
             JobTitle = "job_title",
+            KatalysOfferID = "katalys_offer_id",
+            KatalysPublisherID = "katalys_publisher_id",
+            KatalysTransactionID = "katalys_transaction_id",
             LastName = "last_name",
             LiFatID = "li_fat_id",
             Msclkid = "msclkid",
@@ -4559,6 +4738,7 @@ public class UserPropertiesTest : TestBase
             RdtCid = "rdt_cid",
             Referrer = "referrer",
             ReferringDomain = "referring_domain",
+            RenshuUid = "renshu_uid",
             Sacid = "sacid",
             Sccid = "sccid",
             Sid = "sid",
