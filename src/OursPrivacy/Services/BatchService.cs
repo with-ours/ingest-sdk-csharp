@@ -74,19 +74,16 @@ public sealed class BatchServiceWithRawResponse : IBatchServiceWithRawResponse
             Params = parameters,
         };
         var response = await this._client.Execute(request, cancellationToken).ConfigureAwait(false);
-        return new(
-            response,
-            async (token) =>
+        return new(response, async (token) =>
+        {
+            var batch = await response
+                .Deserialize<BatchCreateResponse>(token)
+                .ConfigureAwait(false);
+            if (this._client.ResponseValidation)
             {
-                var batch = await response
-                    .Deserialize<BatchCreateResponse>(token)
-                    .ConfigureAwait(false);
-                if (this._client.ResponseValidation)
-                {
-                    batch.Validate();
-                }
-                return batch;
+                batch.Validate();
             }
-        );
+            return batch;
+        });
     }
 }

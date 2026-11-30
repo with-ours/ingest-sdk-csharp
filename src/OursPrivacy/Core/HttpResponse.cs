@@ -63,12 +63,12 @@ public class HttpResponse : IDisposable
         try
         {
             return await JsonSerializer
-                    .DeserializeAsync<T>(
-                        await this.ReadAsStream(cts.Token).ConfigureAwait(false),
-                        ModelBase.SerializerOptions,
-                        cts.Token
-                    )
-                    .ConfigureAwait(false)
+                .DeserializeAsync<T>(
+                    await this.ReadAsStream(cts.Token).ConfigureAwait(false),
+                    ModelBase.SerializerOptions,
+                    cts.Token
+                )
+                .ConfigureAwait(false)
                 ?? throw new OursPrivacyInvalidDataException("Response cannot be null");
         }
         catch (HttpRequestException e)
