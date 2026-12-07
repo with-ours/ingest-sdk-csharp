@@ -83,11 +83,13 @@ public class HttpResponse : IDisposable
             this.CancellationToken,
             cancellationToken
         );
-        return await RawMessage.Content.ReadAsStreamAsync(
+        return await RawMessage
+            .Content.ReadAsStreamAsync(
 #if NET
-            cts.Token
+                cts.Token
 #endif
-        ).ConfigureAwait(false);
+            )
+            .ConfigureAwait(false);
     }
 
     public async Task<string> ReadAsString(Threading::CancellationToken cancellationToken = default)
@@ -96,11 +98,13 @@ public class HttpResponse : IDisposable
             this.CancellationToken,
             cancellationToken
         );
-        return await RawMessage.Content.ReadAsStringAsync(
+        return await RawMessage
+            .Content.ReadAsStringAsync(
 #if NET
-            cts.Token
+                cts.Token
 #endif
-        ).ConfigureAwait(false);
+            )
+            .ConfigureAwait(false);
     }
 
     public void Dispose()
